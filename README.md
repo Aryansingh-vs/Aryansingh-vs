@@ -8,16 +8,6 @@
 
 ---
 
-<table>
-<tr>
-<td width="60%" valign="middle">
-
-## About Me
-
-Curious about what’s possible.
-
-</td>
-
 <td width="40%" align="center" valign="middle">
 
 <img src="https://github.com/user-attachments/assets/d244c801-e945-46fe-8749-8c0d1d3edc67" width="530" alt="Aryan Singh" />
